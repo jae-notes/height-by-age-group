@@ -1,25 +1,31 @@
-# Height by Age Group
+# Height by Age Group Analysis
 
 This project explores how height varies across different age groups using a small, synthetic dataset.
 
 ## Dataset
-The dataset contains 20 individuals with the following fields:
+The dataset contains 20 people with three columns:
 - name
 - age
 - height (cm)
 
-The data is divided into three age groups:
-- Children / teens
-- Adults
-- Seniors
+An additional age_group column is derived from age.
 
 ## Goal
-The goal of this project is to:
-- Compare height distributions across age groups
-- Practice basic data analysis workflows with pandas
-- Build familiarity with Git, GitHub, and project structure
+This project analyzes how average height differs across age groups (Child, Adult, Senior).
+The goal is to practice grouping data, calculating summary statistics, and visualizing results using a bar chart.
+
+## Steps
+- Loaded CSV data using pandas
+- Created age groups based on age
+- Calculated average height per age group
+- Visualized results with a bar chart
+
+## Result
+Adults have the highest average height, followed by Seniors and Children.
+This matches expectations based on the raw data and confirms that age grouping changes how averages are interpreted.
 
 ## Tools
 - Python
 - pandas
+- matplotlib
 - Jupyter Notebook
